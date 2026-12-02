@@ -4,7 +4,7 @@
          xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
     <modelVersion>4.0.0</modelVersion>
     <parent>
-        <groupId>com.xmy</groupId>
+        <groupId>com.xmy.notify</groupId>
         <artifactId>notify-service</artifactId>
         <version>1.0.0-SNAPSHOT</version>
     </parent>
@@ -15,6 +15,11 @@
         <dependency>
             <groupId>com.xmy.notify</groupId>
             <artifactId>notify-api</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>org.projectlombok</groupId>
+            <artifactId>lombok</artifactId>
+            <scope>provided</scope>
         </dependency>
     </dependencies>
 
