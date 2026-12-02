@@ -1,5 +1,6 @@
-package com.xmy.notify.email.config;
+package com.xmy.notify.channel.email.config;
 
+import com.aliyun.teautil.models.RuntimeOptions;
 import org.springframework.boot.context.properties.EnableConfigurationProperties;
 import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.Configuration;
@@ -18,5 +19,13 @@ public class EmailConfig {
         config.setEndpoint(properties.getEndpoint().getValue());
 
         return new com.aliyun.dm20151123.Client(config);
+    }
+
+
+    @Bean
+    public RuntimeOptions aliyunRuntimeOptions() {
+        // 邮件发送高级配置，目前采取默认配置，保留修改窗口
+
+        return new RuntimeOptions();
     }
 }

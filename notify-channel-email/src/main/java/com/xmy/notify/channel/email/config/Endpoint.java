@@ -1,4 +1,4 @@
-package com.xmy.notify.email.config;
+package com.xmy.notify.channel.email.config;
 
 import lombok.Getter;
 import lombok.RequiredArgsConstructor;
