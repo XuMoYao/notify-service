@@ -6,3 +6,17 @@ aliyun:
   email:
     # 发件人邮箱
     account-name: xmy@xumoyao.space
+
+server:
+  port: 8091
+
+spring:
+  application:
+    name: notify-service         # 在注册中心显示的服务名
+  cloud:
+    nacos:
+      discovery:
+        server-addr: 192.168.31.58:8848    # 注意是 8848，不是控制台的 8081
+        namespace: dev
+        username: notify-service                    # 见下面的说明
+        password: ${NACOS_PASSWORD}
